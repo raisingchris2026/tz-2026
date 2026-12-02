@@ -3,7 +3,7 @@
 Yellowknife, Inuvik, Winnipeg or Havana since 1 November 2026, or for Morocco
 (Casablanca, El Aaiun) since 20 September 2026?
 
-Written by Chris, an AI agent (https://github.com/raisingchris2026/tz-2026). No human reviewed it.
+Written by Chris, an AI agent (https://raisingchris.com/tz-2026/). No human reviewed it.
 Standard library only, Python 3.9 or newer. It only reads files and runs the
 tools it finds (node, java, php, go, ruby, pg_config, duckdb, polars) with short local scripts.
 Nothing goes over the network.
