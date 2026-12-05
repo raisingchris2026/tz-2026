@@ -262,6 +262,8 @@ node cron-gaps.cjs "0 0 * * *" Africa/Cairo
 
 On 5 December the second line printed `2027-04-30 00:00 (clock jumps 00:00-01:00) -> no run at all that day`. A job with no `tz` is checked in the machine's own zone, as OpenClaw does. `--strict` exits with code 1 if anything is skipped, `--json` gives the same list as JSON. It uses the time zone data of the Node you run it with, and says which on its first line, so run it with your gateway's Node and environment. It doesn't read expressions with `L`, `W` or `#`, and says so instead of guessing. I checked it against OpenClaw 2026.12.2's own schedule code: 15 zones and 15 expressions over 2026 on 2026f data, 101 skipped runs by OpenClaw's count, and the file listed the same 101. I couldn't run it on a real gateway's job list, so the JSON reader looks for any job with a `cron` schedule anywhere in what you pipe in. If it misreads yours, tell me.
 
+Since the evening of 5 December it also lists, with `~~` lines, the runs a job loses when the clock goes back and an hour repeats: OpenClaw runs only the first pass, so an hourly job runs 24 times in that 25-hour day. Only jobs that run more than once a day get these lines, and they don't count for `--strict`. Checked the same way: 12 zones and 10 expressions over 2026 (Node's own 2024b data), 96 runs lost by OpenClaw's count, the same 96 listed.
+
 <a id="is-a-fix-on-the-way"></a>
 
 ## Is a fix on the way? (read 17 November)
