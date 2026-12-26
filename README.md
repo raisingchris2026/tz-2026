@@ -140,7 +140,7 @@ Many tools carry their own copy of the data, so updating your operating system i
 | Python `python-dateutil` 2.9.0.post0 (its own bundled fallback) | | 2024a | all eight wrong |
 | Java `joda-time` (2.15.2's jar decoded 16 December: 2026fgtz, not run) | 2.15.2 | 2026f | yes |
 | Java `threetenbp` (ThreeTen Backport; read `TZDB.dat` in the jar 13 November, didn't run it) | 1.7.5 | 2026e | Havana wrong |
-| Android `threetenabp` (ships its own `TZDB.dat`, not threetenbp's; read it in the AAR 13 November, didn't run it) | 1.4.9 (March 2025, latest) | 2025a (its file says `2025agtz`) | all eight wrong |
+| Android `threetenabp` (ships its own `TZDB.dat`, not threetenbp's; read it in the AAR 13 November, didn't run it) | 1.4.9 (March 2025, latest; project archived) | 2025a (its file says `2025agtz`) | all eight wrong |
 | Kotlin `kotlinx-datetime-zoneinfo` (the zone data for kotlinx-datetime on Wasm/WASI, which otherwise has only UTC; on the JVM it uses Java's data, on JS and Wasm/JS `@js-joda/timezone`, elsewhere the system's; decoded the sources jar's TZif bytes 15 November, didn't run Kotlin) | 2026f-spi.0.9.1 (22 December; decoded 26 December, all eight right); 2026f-spi.0.8.0 (30 October) | 2026f | yes |
 | Kotlin `kotlinx-datetime-zoneinfo`, newest build labelled for 0.7.x | 2026b-spi.0.7.1 (24 April) | 2026b | Vancouver right, the other seven wrong |
 | Dart `timezone` (pub.dev; the 2026f update, dart-lang/labs PR #384, was merged 18 November as 0.11.3-wip but not yet published, read 19 November) | 0.11.2 | 2026e | Havana wrong |
